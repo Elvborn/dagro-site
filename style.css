@@ -1,0 +1,64 @@
+/* Dagro website: brand colours and type from docs/brand/README.md. No external requests, no tracking. */
+@font-face{font-family:Inter;src:url(fonts/inter_regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter_semibold.ttf) format("truetype");font-weight:600;font-display:swap}
+:root{
+  color-scheme:light dark;
+  --bg:#FAF8F4;--surface:#FFFFFF;--fg:#2B2A33;--muted:#5F5D68;
+  --accent:#4D7C64;--accent-strong:#3F6B55;--accent-soft:#E3EEE7;--routine:#695DA3;--routine-soft:#ECE9F7;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#1C1B22;--surface:#26252D;--fg:#EDEBF2;--muted:#B4B1BE;
+  --accent:#7FB096;--accent-strong:#A6CDB8;--accent-soft:#24382E;--routine:#B3A9E0;--routine-soft:#2E2A40;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--accent-strong)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:62rem;margin:0 auto;padding:0 20px}
+
+header{display:flex;align-items:center;justify-content:space-between;padding-block:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:1.35rem;color:var(--accent-strong);text-decoration:none}
+.brand img{width:40px;height:40px}
+.lang{font-size:.95rem}
+
+/* Hero: soft arcs behind a tilted phone, like the approved social cover style. */
+.hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding-block:24px 56px}
+.hero::before{content:"";position:absolute;inset-inline-end:-140px;top:-60px;width:620px;height:620px;border-radius:50%;
+  border:56px solid var(--accent-soft);z-index:-1}
+.hero::after{content:"";position:absolute;inset-inline-end:40px;bottom:-40px;width:260px;height:260px;border-radius:50%;
+  border:36px solid var(--routine-soft);z-index:-1}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:0 0 16px;font-weight:600}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 24px;max-width:32rem}
+.soon{display:inline-block;background:var(--accent-soft);color:var(--accent-strong);border-radius:999px;padding:8px 18px;font-weight:600}
+
+.phone{border-radius:28px;overflow:hidden;box-shadow:0 18px 40px rgba(30,30,40,.18);border:6px solid var(--surface);background:var(--surface)}
+.hero .phone{max-width:300px;margin-inline:auto;transform:rotate(4deg)}
+
+h2{font-size:1.6rem;line-height:1.25;margin:0 0 10px;font-weight:600}
+section{padding-block:40px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.feature .phone{max-width:260px;margin-inline:auto;transform:rotate(-3deg)}
+.feature:nth-of-type(even) .text{order:2}
+.feature:nth-of-type(even) .phone{transform:rotate(3deg)}
+.feature p{color:var(--muted);margin:0;max-width:28rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:20px}
+.card{background:var(--surface);border-radius:16px;padding:24px}
+.card h2{font-size:1.25rem}
+.card p{color:var(--muted);margin:0}
+.card.price{background:var(--accent-soft)}
+.card.price h2{color:var(--accent-strong)}
+
+ul.help{padding-inline-start:1.2rem;color:var(--muted);margin:8px 0 0}
+
+footer{border-top:1px solid color-mix(in srgb,var(--fg) 12%,transparent);margin-top:40px;padding-block:28px 48px;font-size:.95rem;color:var(--muted)}
+footer p{margin:6px 0}
+
+@media (max-width:720px){
+  .hero,.feature{grid-template-columns:1fr}
+  .hero::before{width:420px;height:420px;inset-inline-end:-200px;top:-20px}
+  .feature:nth-of-type(even) .text{order:0}
+  .hero .phone{max-width:240px}
+  .feature .phone{max-width:220px}
+}
+@media (prefers-reduced-motion:no-preference){.phone{transition:transform .4s ease}.phone:hover{transform:rotate(0)}}

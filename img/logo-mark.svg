@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Dagro logo mark: the sun with the tick cut out, in accent/primary-strong on a transparent background. Copy of docs/research/icon/g2-mono.svg. -->
+  <mask id="cut"><rect width="108" height="108" fill="#fff"/><path d="M43.56 59.16 L51.1 66.7 L65.02 51.62" fill="none" stroke="#000" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  <g fill="#3F6B55" stroke="#3F6B55" mask="url(#cut)">
+  <circle cx="54" cy="58" r="21" stroke="none"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <line x1="54" y1="31" x2="54" y2="24"/>
+    <line x1="34.91" y1="38.91" x2="29.96" y2="33.96"/>
+    <line x1="73.09" y1="38.91" x2="78.04" y2="33.96"/>
+  </g>
+  </g>
+</svg>

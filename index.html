@@ -3,25 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dagro</title>
-<style>
-:root{color-scheme:light dark;--bg:#fbf8f3;--fg:#2b2a28;--muted:#6b665e;--accent:#3f6f6a}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1b1a;--fg:#ece8e1;--muted:#a9a297;--accent:#8fc2bb}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:42rem;margin:0 auto;padding:2rem 16px 3rem}
-h1{font-size:1.7rem;margin:0 0 .5rem}
-p{margin:.5rem 0}
-.muted{color:var(--muted)}
-a{color:var(--accent)}
-</style>
+<title>Dagro – milde todos og rutiner</title>
+<meta name="description" content="Blide todos og rutiner til alle. Lavet med ADHD og depression i tankerne. Privat og offline.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="wrap">
+<header>
+  <a class="brand" href="./"><img src="img/logo-mark.svg" alt="">Dagro</a>
+  <a class="lang" href="en/" lang="en" hreflang="en">English</a>
+</header>
+
 <main>
-<h1>Dagro</h1>
-<p>Her bor Dagro – milde todos og rutiner, en app til Android.</p>
-<p lang="en" class="muted">This is the home of Dagro – gentle to-dos &amp; routines, an app for Android.</p>
-<p><a href="privacy/">Privatlivspolitik</a> · <a href="privacy/en/" lang="en">Privacy policy</a></p>
-<p><a href="terms/">Servicevilkår</a> · <a href="terms/en/" lang="en">Terms of Service</a></p>
+<div class="hero">
+  <div>
+    <h1>En todo-app, der er på din side.</h1>
+    <p class="lead">Dagro samler dine todos og rutiner i ét roligt overblik. Lavet med ADHD og depression i tankerne, men til alle, der har svært ved at komme i gang, let mister overblikket eller bare har brug for lidt mindre støj.</p>
+    <span class="soon">Kommer snart på Google Play</span>
+  </div>
+  <img class="phone" src="img/da-01-today.webp" width="540" height="960" alt="Dagros I dag-skærm med todos og rutiner for dagen">
+</div>
+
+<section class="feature">
+  <div class="text">
+    <h2>Få det ud af hovedet</h2>
+    <p>Skriv ting ned i Senere, så snart du kommer i tanke om dem. Du behøver ikke vide, hvornår de skal ske. Kun titlen er nødvendig.</p>
+  </div>
+  <img class="phone" src="img/da-02-later.webp" width="540" height="960" alt="Senere-listen med ting, der ikke har en dag endnu" loading="lazy">
+</section>
+
+<section class="feature">
+  <div class="text">
+    <h2>Efter dagens overskud</h2>
+    <p>Giv dine todos en energi: let, middel eller tung. Sig, hvordan din energi er i dag, så foreslår Dagro det, der passer.</p>
+  </div>
+  <img class="phone" src="img/da-03-day-energy.webp" width="540" height="960" alt="På en dag med god energi foreslår Dagro en ting fra Senere" loading="lazy">
+</section>
+
+<section class="feature">
+  <div class="text">
+    <h2>Små rutiner, blide påmindelser</h2>
+    <p>Rutiner til det, der kommer igen og igen: hver dag, faste ugedage eller fx "3 gange om ugen" uden faste dage. Påmindelser kommer kun, når du selv har bedt om dem.</p>
+  </div>
+  <img class="phone" src="img/da-04-routines.webp" width="540" height="960" alt="Rutine-listen med gentagelser og påmindelser" loading="lazy">
+</section>
+
+<section class="cards">
+  <div class="card">
+    <h2>Én dag ad gangen</h2>
+    <p>Læg ting på en dag, når du er klar. Det, du ikke når, går stille tilbage til Senere. Ingen røde tal, ingen skyld.</p>
+  </div>
+  <div class="card">
+    <h2>Lidt hjælp til at komme i gang</h2>
+    <ul class="help">
+      <li>Et første skridt under en todo</li>
+      <li>Del en stor opgave op i mindre trin</li>
+      <li>Begivenheder fra din kalender ved siden af dagens ting</li>
+      <li>Noter, et tilbageblik på ugen og en widget</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Privat og offline</h2>
+    <p>Alt bliver på din telefon. Ingen konto, ingen reklamer, ingen sporing. Du kan altid eksportere dine data.</p>
+  </div>
+  <div class="card price">
+    <h2>Prøv det i 14 dage</h2>
+    <p>Gratis i 14 brugsdage, og dage, hvor du ikke åbner appen, tæller ikke med. Derefter ét engangskøb, hvor du selv vælger prisen. Intet abonnement. Uden køb kan du stadig se og eksportere alt.</p>
+  </div>
+</section>
 </main>
+
+<footer>
+  <p><a href="privacy/">Privatlivspolitik</a> · <a href="terms/">Servicevilkår</a></p>
+  <p>Lavet af Elvborn Studio · <a href="mailto:elvborn.studio@gmail.com">elvborn.studio@gmail.com</a></p>
+  <p><a href="https://www.instagram.com/elvborn.studio/">Instagram</a> · <a href="https://www.tiktok.com/@elvborn.studio">TikTok</a> · <a href="https://www.youtube.com/@ElvbornStudio">YouTube</a> · <a href="https://www.facebook.com/elvborn.studio">Facebook</a></p>
+  <p>Siden bruger ingen cookies og ingen sporing.</p>
+</footer>
+</div>
 </body>
 </html>
