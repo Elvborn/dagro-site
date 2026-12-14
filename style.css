@@ -61,4 +61,4 @@ footer p{margin:6px 0}
   .hero .phone{max-width:240px}
   .feature .phone{max-width:220px}
 }
-@media (prefers-reduced-motion:no-preference){.phone{transition:transform .4s ease}.phone:hover{transform:rotate(0)}}
+@media (prefers-reduced-motion:no-preference){.phone{transition:transform .4s ease}.hero .phone:hover,.feature .phone:hover,.feature:nth-of-type(even) .phone:hover{transform:rotate(0)}}
