@@ -29,7 +29,7 @@ header{display:flex;align-items:center;justify-content:space-between;padding-blo
   border:36px solid var(--routine-soft);z-index:-1}
 h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:0 0 16px;font-weight:600}
 .lead{font-size:1.15rem;color:var(--muted);margin:0 0 24px;max-width:32rem}
-.soon{display:inline-block;background:var(--accent-soft);color:var(--accent-strong);border-radius:999px;padding:8px 18px;font-weight:600}
+.soon{display:inline-block;background:var(--accent-soft);color:var(--accent-strong);border-radius:999px;padding:8px 18px;font-weight:600;text-decoration:none}
 
 .phone{border-radius:28px;overflow:hidden;box-shadow:0 18px 40px rgba(30,30,40,.18);border:6px solid var(--surface);background:var(--surface)}
 .hero .phone{max-width:300px;margin-inline:auto;transform:rotate(4deg)}
